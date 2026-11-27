@@ -12,10 +12,10 @@ Contact: Sebastian.Kuehne80@gmx.de
 
 ## Legal Notice
 
-Sebastian Altenkirch 
-Tittmannstr. 6 
-01309 Dresden 
-Germany 
+Sebastian Altenkirch <br>
+Tittmannstr. 6 <br>
+01309 Dresden <br>
+Germany <br>
 Email: Sebastian.Kuehne80@gmx.de 
 
 ---
@@ -34,9 +34,9 @@ Kontakt: Sebastian.Kuehne80@gmx.de
 
 ## Impressum
 
-Angaben gemäß § 5 DDG:
-Sebastian Altenkirch
-Tittmannstr. 6
-01309 Dresden
-Germany
+Angaben gemäß § 5 DDG: <br>
+Sebastian Altenkirch <br>
+Tittmannstr. 6 <br>
+01309 Dresden <br>
+Germany <br>
 E-Mail: Sebastian.Kuehne80@gmx.de
